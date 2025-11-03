@@ -1,0 +1,45 @@
+from functools import wraps
+
+def powtorz(n):
+    
+    def dekorator(funkcja):
+        @wraps(funkcja)
+        def wrapper(*args, **kwargs):
+            wynik = None
+            for i in range(n):
+                wynik = funkcja(*args, **kwargs)
+            return wynik  
+        return wrapper
+    return dekorator
+
+
+
+@powtorz(3)
+def powitanie(imie):
+    print(f"Witaj, {imie}!")
+
+
+@powtorz(5)
+def pokaz_liczbe(liczba):
+    print(f"Liczba: {liczba}")
+    return liczba * 2
+
+
+@powtorz(2)
+def oblicz_sume(a, b):
+    wynik = a + b
+    print(f"{a} + {b} = {wynik}")
+    return wynik
+
+
+
+print("=" * 50)
+powitanie("Ewa")
+
+print("\n" + "=" * 50)
+wynik = pokaz_liczbe(7)
+print(f"Zwrócono: {wynik}")
+
+print("\n" + "=" * 50)
+wynik2 = oblicz_sume(3, 4)
+print(f"Ostatni wynik: {wynik2}")

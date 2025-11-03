@@ -1,0 +1,11 @@
+samogloski = "aeiouy"
+
+zdanie = input("Wpisz zdanie: ")
+
+for litera in zdanie:
+    
+    if litera.lower() not in samogloski:
+        continue  
+    print(litera, end='')  
+
+print()  

@@ -1,0 +1,11 @@
+"""
+
+Stwórz prostą aplikację do zarządzania listą zadań. Program
+powinien:
+Przy starcie próbować wczytać zadania z pliku zadania.json .
+Pozwalać użytkownikowi dodać nowe zadanie.
+Pozwalać wyświetlić wszystkie zadania.
+Przy zamknięciu (lub na polecenie) zapisywać aktualną listę zadań do pliku
+zadania.json .
+
+"""

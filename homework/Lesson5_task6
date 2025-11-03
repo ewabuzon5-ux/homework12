@@ -1,0 +1,16 @@
+sekret = 42  
+
+while True:  
+    wejscie = input("Zgadnij liczbę: ")  
+
+    try:
+        liczba = int(wejscie)  
+    except ValueError:
+        print("To nie jest ta liczba. Spróbuj jeszcze raz.")
+        continue  
+
+    if liczba == sekret:
+        print("Gratulacje — zgadłeś! 🎉")
+        break  
+    else:
+        print("To nie ta liczba. Spróbuj jeszcze raz.")  

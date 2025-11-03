@@ -1,0 +1,6 @@
+dlugosc = float(input("Podaj długość prostokąta: "))
+szerokosc = float(input("podaj szerokość prostokąta: "))
+
+pole = dlugosc * szerokosc
+
+print (f"Pole powierzchni prostokąta wynosi: {pole} ")

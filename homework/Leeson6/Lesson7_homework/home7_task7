@@ -1,0 +1,38 @@
+def loguj(funkcja):
+
+    def wrapper(*args, **kwargs):
+        print(f"Uruchamiam funkcję {funkcja.__name__}...")
+        wynik = funkcja(*args, **kwargs)
+        print(f"Zakończono funkcję {funkcja.__name__}")
+        return wynik
+    return wrapper
+
+
+@loguj
+def powitanie(imie):
+    print(f"Witaj, {imie}!")
+    return f"Pozdrowienia dla {imie}"
+
+
+@loguj
+def dodaj(a, b):
+    return a + b
+
+
+@loguj
+def oblicz_potege(liczba, wykladnik=2):
+    return liczba ** wykladnik
+
+
+
+print("=" * 50)
+wynik1 = powitanie("Anna")
+print(f"Zwrócono: {wynik1}")
+
+print("\n" + "=" * 50)
+wynik2 = dodaj(5, 3)
+print(f"Wynik: {wynik2}")
+
+print("\n" + "=" * 50)
+wynik3 = oblicz_potege(2, 3)
+print(f"Wynik: {wynik3}")

@@ -1,0 +1,2 @@
+kwadraty_dodatnich = [x**2 for x in liczby if x > 0]
+print(kwadraty_dodatnich)  # [4, 64, 100]

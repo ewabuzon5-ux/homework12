@@ -1,0 +1,5 @@
+
+#Stwórz program, który pyta o nazwę pliku, odczytuje go, a następnie zlicza i
+#wyświetla całkowitą liczbę słów w tym pliku. Obsłuż błąd FileNotFoundError , jeśli plik nie
+#istnieje
+

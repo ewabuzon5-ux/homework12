@@ -1,0 +1,7 @@
+imie = input("Podaj swoje imię: ")
+
+pierwsza_duza = imie[0].upper()
+pierwsza_mala = imie[0].lower()
+
+print(f"kod ASCII dla '{pierwsza_duza}' to {ord(pierwsza_duza)}")
+print(f"kod ASCII dla '{pierwsza_mala}' to {ord(pierwsza_mala)}")

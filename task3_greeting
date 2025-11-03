@@ -1,0 +1,5 @@
+imię = input ("Jak masz na imię?")
+wiek = input ("Ile masz lat?")
+
+print(f"Cześć {imię}! Miło mi cię poznać")
+print(f"Masz {wiek} lat - świetnie!")

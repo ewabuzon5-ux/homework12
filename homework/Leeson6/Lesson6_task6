@@ -1,0 +1,7 @@
+def wielokrotne_powitanie(imie: str, ilosc: int) -> None:
+    """Wyświetla powitanie z imieniem określoną liczbę razy."""
+    for _ in range(ilosc):
+        print(f"Cześć, {imie}!")
+
+
+wielokrotne_powitanie("Ewa", 3)

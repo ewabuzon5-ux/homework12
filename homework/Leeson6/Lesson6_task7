@@ -1,0 +1,9 @@
+def analiza_listy(lista: list[int]) -> tuple[int, int, int]:
+    """Zwraca minimum, maksimum i sumę elementów z listy."""
+    return (min(lista), max(lista), sum(lista))
+
+
+# Przykłady użycia
+print(analiza_listy([5, 2, 9, 1, 7]))
+print(analiza_listy([10, 20, 30, 40]))
+print(analiza_listy([3, 7, 2, 8, 1]))

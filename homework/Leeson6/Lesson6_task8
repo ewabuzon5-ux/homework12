@@ -1,0 +1,16 @@
+def stworz_profil(imie: str, **dane_dodatkowe) -> dict:
+    """Tworzy profil użytkownika z imieniem i dodatkowymi danymi."""
+    profil = {"imie": imie}
+    profil.update(dane_dodatkowe)
+    return profil
+
+
+# Przykłady użycia
+profil1 = stworz_profil("Ola", wiek=35, miasto="Warszawa")
+print(profil1)
+
+profil2 = stworz_profil("Ewa", wiek=48, miasto="Myszków", zawod="ekonomista")
+print(profil2)
+
+
+

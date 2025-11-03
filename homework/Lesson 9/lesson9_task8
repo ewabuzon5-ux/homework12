@@ -1,0 +1,7 @@
+"""
+
+Wyobraź sobie, że masz duży plik log.txt . Napisz program, który
+pyta użytkownika o szukane słowo (np. "ERROR") i zapisuje wszystkie linie zawierające to
+słowo do nowego pliku wyniki_wyszukiwania.txt
+
+"""

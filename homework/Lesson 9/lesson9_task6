@@ -1,0 +1,7 @@
+"""
+
+Napisz program, który odczytuje plik produkty.csv i oblicza sumę cen
+wszystkich produktów. Użyj csv.DictReader , aby łatwiej odwoływać się do kolumn po
+nazwach.
+
+"""

@@ -1,0 +1,14 @@
+def stworz_licznik(start=0):
+    licznik = start
+    
+    def zwieksz():
+        nonlocal licznik
+        licznik += 1
+        return licznik
+    
+    return zwieksz
+
+
+licznik = stworz_licznik(10)
+print(licznik())  
+print(licznik())  

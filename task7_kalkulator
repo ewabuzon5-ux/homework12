@@ -1,0 +1,6 @@
+dlugosc = float(input("podaj długość prostokąta: "))
+szerokosc = float(input("podaj szerokość prostokąta: "))
+
+obwod = 2 * (dlugosc + szerokosc)
+
+print(f"Obwód prostokąta wynosi {obwod}.")
